@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VANGUARD ROOFING & SPRAY FOAM | Commercial & Luxury Residential Contractors</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0A0C10',
+                            panel: '#12161F',
+                            card: '#181E29',
+                            border: '#222B3A',
+                            red: '#D91B24',
+                            redDark: '#A81119',
+                            redGlow: 'rgba(217, 27, 36, 0.25)',
+                            silver: '#94A3B8',
+                            accent: '#F43F5E'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Outfit', 'sans-serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0A0C10;
+            color: #E2E8F0;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, h5, h6, .brand-font {
+            font-family: 'Outfit', sans-serif;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(rgba(217, 27, 36, 0.12) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+        .glass-card {
+            background: rgba(18, 22, 31, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card-hover:hover {
+            border-color: rgba(217, 27, 36, 0.5);
+            box-shadow: 0 10px 30px -10px rgba(217, 27, 36, 0.25);
+            transform: translateY(-4px);
+        }
+        /* Custom range slider styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: #222B3A;
+            border-radius: 9999px;
+            height: 8px;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #D91B24;
+            cursor: pointer;
+            box-shadow: 0 0 12px rgba(217, 27, 36, 0.8);
+            border: 2px solid #FFFFFF;
+            transition: transform 0.1s;
+        }
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        /* Before-After custom handle */
+        .comparison-slider-wrapper {
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+        }
+        /* Subtle glow pulse */
+        @keyframes subtlePulse {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 0.55; transform: scale(1.05); }
+        }
+        .animate-pulse-glow {
+            animation: subtlePulse 5s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="selection:bg-brand-red selection:text-white">
+
+    <!-- TOP EMERGENCY ALERT & CREDENTIALS BAR -->
+    <div class="bg-brand-panel border-b border-brand-border text-xs py-2 px-4 text-brand-silver">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-3">
+                <span class="inline-flex items-center gap-1.5 text-brand-red font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-brand-red animate-ping"></span>
+                    24/7 COMMERCIAL EMERGENCY RESPONSE
+                </span>
+                <span class="hidden md:inline text-gray-600">|</span>
+                <span class="hidden md:inline"><i class="fa-solid fa-shield-halved text-emerald-400 mr-1"></i> CA License #948210 (A, B, C-39)</span>
+            </div>
+            <div class="flex items-center gap-5">
+                <a href="tel:8005557663" class="hover:text-white transition flex items-center gap-1.5 font-medium text-slate-200">
+                    <i class="fa-solid fa-phone-volume text-brand-red"></i>
+                    (800) 555-ROOF [7663]
+                </a>
+                <span class="text-gray-600">|</span>
+                <span class="flex items-center gap-1 text-amber-400">
+                    <i class="fa-solid fa-star text-xs"></i>
+                    <i class="fa-solid fa-star text-xs"></i>
+                    <i class="fa-solid fa-star text-xs"></i>
+                    <i class="fa-solid fa-star text-xs"></i>
+                    <i class="fa-solid fa-star text-xs"></i>
+                    <span class="text-white ml-1 text-xs font-semibold">4.9/5 Rating</span>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN STICKY NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-brand-dark/95 backdrop-blur-md border-b border-brand-border transition-all duration-300" id="mainHeader">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 rounded-lg bg-gradient-to-br from-brand-red to-brand-redDark flex items-center justify-center text-white text-xl shadow-lg shadow-brand-red/20 group-hover:scale-105 transition duration-300">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <div>
+                    <span class="block brand-font text-2xl font-extrabold tracking-tight text-white leading-none">
+                        VANGUARD<span class="text-brand-red">.</span>
+                    </span>
+                    <span class="text-[10px] uppercase font-bold tracking-widest text-brand-silver">Roofing & Spray Foam</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Items -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium">
+                <a href="#services" class="text-slate-300 hover:text-white transition hover:text-brand-red">Services</a>
+                <a href="#estimator" class="text-slate-300 hover:text-white transition hover:text-brand-red flex items-center gap-1.5">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-red opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-red"></span>
+                    </span>
+                    Cost Estimator
+                </a>
+                <a href="#before-after" class="text-slate-300 hover:text-white transition hover:text-brand-red">Restorations</a>
+                <a href="#portfolio" class="text-slate-300 hover:text-white transition hover:text-brand-red">Projects</a>
+                <a href="#matrix" class="text-slate-300 hover:text-white transition hover:text-brand-red">The Vanguard Standard</a>
+                <a href="#contact" class="text-slate-300 hover:text-white transition hover:text-brand-red">Contact</a>
+            </nav>
+
+            <!-- CTA Actions -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="#estimator" class="px-4 py-2.5 rounded-lg border border-brand-border hover:border-slate-500 text-sm font-semibold text-slate-200 hover:text-white transition">
+                    Quick Estimate
+                </a>
+                <a href="#contact" class="px-5 py-2.5 rounded-lg bg-gradient-to-r from-brand-red to-brand-redDark text-white text-sm font-semibold shadow-lg shadow-brand-red/30 hover:shadow-brand-red/50 hover:brightness-110 transition flex items-center gap-2">
+                    <i class="fa-solid fa-calendar-check text-xs"></i>
+                    Schedule Drone Scan
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobileMenuBtn" class="lg:hidden p-2 text-slate-400 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-brand-panel border-b border-brand-border px-6 py-6 space-y-4">
+            <a href="#services" class="block text-slate-200 hover:text-brand-red py-2 font-medium">Services</a>
+            <a href="#estimator" class="block text-slate-200 hover:text-brand-red py-2 font-medium">Cost Estimator</a>
+            <a href="#before-after" class="block text-slate-200 hover:text-brand-red py-2 font-medium">Before & After</a>
+            <a href="#portfolio" class="block text-slate-200 hover:text-brand-red py-2 font-medium">Commercial Portfolio</a>
+            <a href="#matrix" class="block text-slate-200 hover:text-brand-red py-2 font-medium">Why Vanguard</a>
+            <a href="#contact" class="block text-slate-200 hover:text-brand-red py-2 font-medium">Book Drone Inspection</a>
+            <div class="pt-4 border-t border-brand-border flex flex-col gap-3">
+                <a href="tel:8005557663" class="w-full text-center py-3 bg-brand-card rounded-lg text-white font-semibold">
+                    <i class="fa-solid fa-phone mr-2 text-brand-red"></i> Call (800) 555-7663
+                </a>
+                <a href="#contact" class="w-full text-center py-3 bg-brand-red rounded-lg text-white font-semibold shadow-lg shadow-brand-red/30">
+                    Get Free Estimate
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-12 pb-20 lg:pt-24 lg:pb-32 overflow-hidden hero-pattern">
+        <!-- Glow Backdrops -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-brand-red/15 rounded-full blur-[120px] pointer-events-none animate-pulse-glow"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column / Headlines -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-red/10 border border-brand-red/30 text-brand-red text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-award"></i>
+                        Voted Northern California's #1 Spray Foam Contractor
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.12]">
+                        Engineered Roofing & Spray Foam Insulation <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-brand-red">
+                            Built to Outlast 30+ Years.
+                        </span>
+                    </h1>
+
+                    <p class="text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
+                        Commercial Spray Polyurethane Foam (SPF), seamless cool roof coatings, architectural metal, and high-performance building envelope insulation. Backed by non-prorated manufacturer warranties and precision drone thermal analytics.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#estimator" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-brand-red hover:bg-brand-redDark text-white font-bold text-base shadow-xl shadow-brand-red/30 hover:shadow-brand-red/50 transition duration-200 flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-calculator text-sm"></i>
+                            Calculate Estimated Cost
+                        </a>
+                        <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl glass-card hover:bg-brand-border text-white font-semibold text-base transition flex items-center justify-center gap-2 border border-slate-700">
+                            <i class="fa-solid fa-paper-plane text-xs text-brand-red"></i>
+                            Request On-Site Drone Scan
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div class="pt-8 border-t border-brand-border grid grid-cols-2 sm:grid-cols-4 gap-4 text-center lg:text-left">
+                        <div>
+                            <div class="brand-font text-2xl font-bold text-white">45+ <span class="text-brand-red">Yrs</span></div>
+                            <div class="text-xs text-brand-silver font-medium">Industry Legacy</div>
+                        </div>
+                        <div>
+                            <div class="brand-font text-2xl font-bold text-white">12M+ <span class="text-brand-red">SF</span></div>
+                            <div class="text-xs text-brand-silver font-medium">Roofing Installed</div>
+                        </div>
+                        <div>
+                            <div class="brand-font text-2xl font-bold text-white">Title 24</div>
+                            <div class="text-xs text-brand-silver font-medium">Cool Roof Certified</div>
+                        </div>
+                        <div>
+                            <div class="brand-font text-2xl font-bold text-white">Zero</div>
+                            <div class="text-xs text-brand-silver font-medium">Leak Callbacks</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column / Showcase Card Hero Image -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-2xl overflow-hidden border border-brand-border bg-brand-panel p-2 shadow-2xl shadow-black/80">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80" 
+                             alt="Modern Industrial and Residential Roofing System" 
+                             class="w-full h-[430px] object-cover rounded-xl"
+                             onerror="this.src='https://placehold.co/800x600/181E29/FFFFFF?text=Industrial+Roofing+Systems'">
+
+                        <!-- Floating Micro Badges -->
+                        <div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-brand-dark/90 backdrop-blur-md border border-white/10 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-leaf"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-brand-silver">Energy Conservation</div>
+                                    <div class="text-sm font-bold text-white">Up to 40% Lower HVAC Bills</div>
+                                </div>
+                            </div>
+                            <span class="px-2.5 py-1 bg-brand-red/20 text-brand-red text-xs font-bold rounded">SPF R-6.5/in</span>
+                        </div>
+                    </div>
+
+                    <!-- Decorative Floating Tag -->
+                    <div class="absolute -top-4 -right-4 bg-brand-card border border-brand-border px-4 py-2 rounded-xl shadow-xl hidden sm:flex items-center gap-2 text-xs font-semibold text-slate-200">
+                        <i class="fa-solid fa-circle-check text-brand-red"></i> SPFA Master Certified
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENT LOGOS / ACCREDITATIONS CAROUSEL BAR -->
+    <div class="border-y border-brand-border bg-brand-panel/40 py-6">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-xs font-semibold text-brand-silver uppercase tracking-widest mb-4">Certified & Approved Commercial Applicator For Industry Leaders</p>
+            <div class="flex flex-wrap items-center justify-center gap-8 md:gap-16 opacity-75 grayscale hover:grayscale-0 transition-all duration-300">
+                <span class="font-extrabold text-lg text-slate-300 tracking-wider flex items-center gap-2"><i class="fa-solid fa-shield-virus text-brand-red"></i> CARLISLE SYNTEC</span>
+                <span class="font-extrabold text-lg text-slate-300 tracking-wider flex items-center gap-2"><i class="fa-solid fa-gem text-brand-red"></i> GAF MASTER ELITE</span>
+                <span class="font-extrabold text-lg text-slate-300 tracking-wider flex items-center gap-2"><i class="fa-solid fa-layer-group text-brand-red"></i> FIRESTONE BP</span>
+                <span class="font-extrabold text-lg text-slate-300 tracking-wider flex items-center gap-2"><i class="fa-solid fa-sun text-brand-red"></i> TITLE 24 COOL ROOF</span>
+                <span class="font-extrabold text-lg text-slate-300 tracking-wider flex items-center gap-2"><i class="fa-solid fa-award text-brand-red"></i> SPFA CERTIFIED</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION: INTERACTIVE COST ESTIMATOR (THE SHOWCASE POWER FEATURE) -->
+    <section id="estimator" class="py-20 bg-brand-dark relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/30 text-brand-red text-xs font-bold uppercase tracking-wider mb-3">
+                    <i class="fa-solid fa-calculator"></i>
+                    Interactive Pricing Engine
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Instant Roof & Spray Foam Cost Estimator</h2>
+                <p class="text-slate-400 mt-3 text-base">Adjust square footage, system type, and architecture specs to get an immediate ballpark estimate based on 2026 industry materials & labor indices.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Controls Panel -->
+                <div class="lg:col-span-7 glass-card p-6 sm:p-8 rounded-2xl space-y-7">
+                    
+                    <!-- Slider 1: Sq Ft -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="text-sm font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-ruler-combined text-brand-red"></i> Total Roof / Insulation Area
+                            </label>
+                            <span class="px-3 py-1 rounded-lg bg-brand-panel border border-brand-border text-brand-red font-mono font-bold text-sm" id="areaValueDisplay">
+                                4,500 sq ft
+                            </span>
+                        </div>
+                        <input type="range" id="areaSlider" min="1000" max="25000" step="250" value="4500" class="w-full">
+                        <div class="flex justify-between text-[11px] text-slate-500 mt-1 font-mono">
+                            <span>1,000 sq ft (Residential)</span>
+                            <span>12,000 sq ft</span>
+                            <span>25,000+ sq ft (Industrial)</span>
+                        </div>
+                    </div>
+
+                    <!-- Select 1: Roof System Type -->
+                    <div>
+                        <label class="text-sm font-bold text-white block mb-2">
+                            Select Engineering System
+                        </label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="systemOptions">
+                            <button type="button" data-rate="8.50" data-name="Commercial Spray Foam (SPF) + Cool Roof" class="system-btn active text-left p-3.5 rounded-xl border border-brand-red bg-brand-red/10 text-white transition flex flex-col justify-between">
+                                <span class="font-bold text-sm">Spray Polyurethane Foam (SPF)</span>
+                                <span class="text-xs text-brand-silver mt-1">Seamless monolithic insulation + UV topcoat</span>
+                            </button>
+                            <button type="button" data-rate="7.25" data-name="Single-Ply TPO / PVC Cool Roof" class="system-btn text-left p-3.5 rounded-xl border border-brand-border bg-brand-panel hover:border-slate-600 text-slate-300 transition flex flex-col justify-between">
+                                <span class="font-bold text-sm">Commercial Single-Ply TPO</span>
+                                <span class="text-xs text-brand-silver mt-1">Reflective white heat-welded membrane</span>
+                            </button>
+                            <button type="button" data-rate="13.50" data-name="Architectural Standing Seam Metal" class="system-btn text-left p-3.5 rounded-xl border border-brand-border bg-brand-panel hover:border-slate-600 text-slate-300 transition flex flex-col justify-between">
+                                <span class="font-bold text-sm">Standing Seam Metal Roof</span>
+                                <span class="text-xs text-brand-silver mt-1">50+ year lifetime luxury residential/commercial</span>
+                            </button>
+                            <button type="button" data-rate="5.75" data-name="Architectural Shingles (GAF Timberline)" class="system-btn text-left p-3.5 rounded-xl border border-brand-border bg-brand-panel hover:border-slate-600 text-slate-300 transition flex flex-col justify-between">
+                                <span class="font-bold text-sm">Architectural Designer Shingles</span>
+                                <span class="text-xs text-brand-silver mt-1">High-wind resistant steep-slope shingles</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Additional Multipliers: Pitch & Story -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-xs font-bold text-slate-300 uppercase block mb-1.5">Roof Pitch / Slope</label>
+                            <select id="pitchSelect" class="w-full bg-brand-panel border border-brand-border rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-brand-red">
+                                <option value="1.0">Flat / Low-Slope (0:12 to 2:12)</option>
+                                <option value="1.15">Moderate Slope (3:12 to 6:12)</option>
+                                <option value="1.30">Steep Pitch (7:12 to 12:12)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-xs font-bold text-slate-300 uppercase block mb-1.5">Building Height</label>
+                            <select id="storiesSelect" class="w-full bg-brand-panel border border-brand-border rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-brand-red">
+                                <option value="1.0">1 Story (Standard Access)</option>
+                                <option value="1.10">2 Stories (Scaffolding / Lifts)</option>
+                                <option value="1.25">3+ Stories (High-Rise Rigging)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Tear-off & Old Roof Option -->
+                    <div class="p-3.5 rounded-xl bg-brand-panel border border-brand-border flex items-center justify-between">
+                        <div>
+                            <span class="text-sm font-semibold text-white block">Existing Roof Tear-Off Needed?</span>
+                            <span class="text-xs text-brand-silver">Spray Foam can often be applied directly over existing substrate, saving $10k+ in landfill disposal.</span>
+                        </div>
+                        <label class="relative inline-flex items-center cursor-pointer">
+                            <input type="checkbox" id="tearOffCheckbox" class="sr-only peer">
+                            <div class="w-11 h-6 bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-brand-red"></div>
+                        </label>
+                    </div>
+
+                </div>
+
+                <!-- Live Result Display Card -->
+                <div class="lg:col-span-5 bg-gradient-to-b from-brand-panel to-brand-card p-6 sm:p-8 rounded-2xl border-2 border-brand-red/40 shadow-2xl relative">
+                    <div class="flex items-center justify-between pb-4 border-b border-brand-border">
+                        <span class="text-xs font-bold tracking-wider uppercase text-brand-silver">Projected Investment</span>
+                        <span class="px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-400 text-xs font-bold flex items-center gap-1">
+                            <i class="fa-solid fa-bolt"></i> Real-time calculation
+                        </span>
+                    </div>
+
+                    <div class="my-6">
+                        <div class="text-xs text-brand-silver uppercase font-semibold">Estimated Budget Range</div>
+                        <div class="text-3xl sm:text-4xl font-extrabold text-white mt-1 brand-font tracking-tight" id="estimatedPriceRange">
+                            $34,500 - $41,200
+                        </div>
+                        <p class="text-xs text-slate-400 mt-1" id="selectedSystemLabel">Includes Carlisle SPF Monolithic System + 2-Coat Silicone</p>
+                    </div>
+
+                    <!-- Dynamic Cost Breakdown list -->
+                    <div class="space-y-3 py-4 border-t border-brand-border text-xs">
+                        <div class="flex justify-between text-slate-300">
+                            <span>Engineered Materials & Coating:</span>
+                            <span class="font-mono text-white font-bold" id="breakdownMaterials">$18,500</span>
+                        </div>
+                        <div class="flex justify-between text-slate-300">
+                            <span>Certified Installation Crew & Safety:</span>
+                            <span class="font-mono text-white font-bold" id="breakdownLabor">$14,200</span>
+                        </div>
+                        <div class="flex justify-between text-slate-300">
+                            <span>Permitting & Title 24 Energy Compliance:</span>
+                            <span class="font-mono text-white font-bold" id="breakdownPermits">$2,100</span>
+                        </div>
+                        <div class="flex justify-between text-emerald-400 font-semibold pt-1 border-t border-brand-border/50">
+                            <span>Est. Annual Energy Savings:</span>
+                            <span class="font-mono" id="breakdownSavings">-$1,840 / year</span>
+                        </div>
+                    </div>
+
+                    <!-- Warranty Shield -->
+                    <div class="p-3 rounded-lg bg-brand-dark/80 border border-brand-border flex items-center gap-3 my-4">
+                        <i class="fa-solid fa-award text-2xl text-brand-red"></i>
+                        <div>
+                            <div class="text-xs font-bold text-white">Includes Vanguard 25-Year Non-Prorated Warranty</div>
+                            <div class="text-[11px] text-brand-silver">100% material & labor guarantee with annual complimentary inspection.</div>
+                        </div>
+                    </div>
+
+                    <!-- Lock in Estimate Button -->
+                    <button onclick="transferEstimateToContact()" class="w-full py-4 rounded-xl bg-gradient-to-r from-brand-red to-brand-redDark text-white font-bold text-sm tracking-wide shadow-lg shadow-brand-red/30 hover:brightness-110 transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-lock text-xs"></i>
+                        LOCK IN THIS ESTIMATE & REQUEST SCAN
+                    </button>
+                    <p class="text-center text-[11px] text-slate-500 mt-2.5">Instant lock-in guarantees your material price index for 30 days.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BEFORE & AFTER INTERACTIVE RESTORATION SLIDER (WEDGE ROOFING INSPIRATION) -->
+    <section id="before-after" class="py-20 bg-brand-panel relative border-y border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/30 text-brand-red text-xs font-bold uppercase tracking-wider mb-2">
+                    <i class="fa-solid fa-code-compare"></i>
+                    Proven Transformations
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Interactive Roof Restoration Slider</h2>
+                <p class="text-slate-400 mt-2 text-sm sm:text-base">Drag the center slider left and right to witness the dramatic transformation from a failing, heat-absorbing built-up roof into a seamless, reflective cool foam barrier.</p>
+            </div>
+
+            <!-- Draggable Comparison Box -->
+            <div class="max-w-4xl mx-auto">
+                <div class="comparison-slider-wrapper rounded-2xl border-2 border-brand-border aspect-[16/9] shadow-2xl relative select-none" id="comparisonWrapper">
+                    
+                    <!-- AFTER Image (Background Base) -->
+                    <img src="https://images.unsplash.com/photo-1541888946425-d0fbb1861593?auto=format&fit=crop&w=1400&q=80" 
+                         alt="After - Restored Cool Roof" 
+                         class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute bottom-4 right-4 bg-emerald-600/90 backdrop-blur-md px-3.5 py-1.5 rounded-lg text-white font-bold text-xs uppercase tracking-wider z-10 shadow">
+                        After: Vanguard Seamless Cool SPF Roof
+                    </div>
+
+                    <!-- BEFORE Image (Foreground Clipped) -->
+                    <div class="absolute inset-0 overflow-hidden" id="beforeClip" style="width: 50%;">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=80" 
+                             alt="Before - Degraded Roof" 
+                             class="absolute inset-0 w-full h-full object-cover max-w-none" style="width: 100%; height: 100%;" id="beforeImage">
+                        <div class="absolute bottom-4 left-4 bg-red-700/90 backdrop-blur-md px-3.5 py-1.5 rounded-lg text-white font-bold text-xs uppercase tracking-wider z-10 shadow">
+                            Before: Cracking Leaking Substrate
+                        </div>
+                    </div>
+
+                    <!-- Divider Line with Handle -->
+                    <div class="absolute top-0 bottom-0 w-1 bg-white cursor-ew-resize z-20 shadow-[0_0_15px_rgba(0,0,0,0.8)]" id="sliderHandle" style="left: 50%;">
+                        <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-brand-red text-white flex items-center justify-center text-sm shadow-xl border-2 border-white">
+                            <i class="fa-solid fa-arrows-left-right text-xs"></i>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Quick Transformation Metrics below slider -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+                    <div class="p-4 rounded-xl bg-brand-card border border-brand-border flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-brand-red/20 text-brand-red flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-temperature-arrow-down"></i>
+                        </div>
+                        <div>
+                            <div class="text-white font-bold text-sm">62°F Surface Temp Drop</div>
+                            <div class="text-xs text-brand-silver">Reflects 88% solar infrared heat</div>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-brand-card border border-brand-border flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-droplet-slash"></i>
+                        </div>
+                        <div>
+                            <div class="text-white font-bold text-sm">100% Monolithic Seal</div>
+                            <div class="text-xs text-brand-silver">Zero joints, zero flashings to fail</div>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-brand-card border border-brand-border flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </div>
+                        <div>
+                            <div class="text-white font-bold text-sm">Renewable Forever</div>
+                            <div class="text-xs text-brand-silver">Re-coat every 15-20 yrs for eternity</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE SERVICES SECTION -->
+    <section id="services" class="py-20 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/30 text-brand-red text-xs font-bold uppercase tracking-wider mb-2">
+                    <i class="fa-solid fa-gears"></i>
+                    Engineered Capabilities
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Full-Spectrum Roofing & Envelope Solutions</h2>
+                <p class="text-slate-400 mt-3 text-base">Commercial grade installations engineered to withstand extreme weather, UV exposure, and thermal shock while maximizing interior energy efficiency.</p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Spray Polyurethane Foam -->
+                <div class="glass-card glass-card-hover rounded-2xl overflow-hidden border border-brand-border group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Spray Foam Roofing" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute top-3 right-3 bg-brand-red text-white text-[11px] font-bold px-2.5 py-1 rounded">
+                                OUR FLAGSHIP
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-red transition">Spray Foam (SPF) Roofing</h3>
+                            <p class="text-xs text-brand-silver mt-2 leading-relaxed">
+                                Self-flashing seamless barrier providing high R-value thermal insulation and impenetrable waterproofing for flat and low-slope structures.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> R-6.5 insulation per inch thickness</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Eliminates thermal bridging & condensation</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Conforms directly to irregular shapes</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openServiceModal('spf')" class="w-full py-2.5 rounded-lg border border-brand-border hover:border-brand-red text-slate-200 hover:text-white text-xs font-bold transition flex items-center justify-center gap-2">
+                            <span>Technical Specifications</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 2: Commercial Single-Ply TPO/PVC -->
+                <div class="glass-card glass-card-hover rounded-2xl overflow-hidden border border-brand-border group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Single-Ply TPO Roof" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute top-3 right-3 bg-brand-card text-brand-silver text-[11px] font-bold px-2.5 py-1 rounded border border-brand-border">
+                                COMMERCIAL
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-red transition">Single-Ply TPO & PVC Systems</h3>
+                            <p class="text-xs text-brand-silver mt-2 leading-relaxed">
+                                Highly reflective thermoplastic polyolefin membranes heat-welded at the seams for unmatched chemical, puncture, and moisture resistance.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> 60 to 80 mil heavy-duty membrane options</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Hot-air welded seams stronger than sheet</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Meets Title 24 California Cool Roof standard</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openServiceModal('tpo')" class="w-full py-2.5 rounded-lg border border-brand-border hover:border-brand-red text-slate-200 hover:text-white text-xs font-bold transition flex items-center justify-center gap-2">
+                            <span>Technical Specifications</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 3: Architectural Standing Seam Metal -->
+                <div class="glass-card glass-card-hover rounded-2xl overflow-hidden border border-brand-border group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Standing Seam Metal Roof" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute top-3 right-3 bg-brand-card text-brand-silver text-[11px] font-bold px-2.5 py-1 rounded border border-brand-border">
+                                LUXURY ARCHITECTURAL
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-red transition">Standing Seam Metal Roofing</h3>
+                            <p class="text-xs text-brand-silver mt-2 leading-relaxed">
+                                Custom on-site roll-formed concealed fastener metal roofing. The pinnacle of longevity for prestigious modern residences and institutions.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> 50+ year zero-maintenance life expectancy</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Class A fire rating & 140mph wind resilience</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Kynar 500 premium color finishes</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openServiceModal('metal')" class="w-full py-2.5 rounded-lg border border-brand-border hover:border-brand-red text-slate-200 hover:text-white text-xs font-bold transition flex items-center justify-center gap-2">
+                            <span>Technical Specifications</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 4: Spray Foam Building Envelope Insulation -->
+                <div class="glass-card glass-card-hover rounded-2xl overflow-hidden border border-brand-border group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Spray Foam Building Insulation" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute top-3 right-3 bg-brand-card text-brand-silver text-[11px] font-bold px-2.5 py-1 rounded border border-brand-border">
+                                ENVELOPE / INSULATION
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-red transition">Whole-Structure Spray Foam</h3>
+                            <p class="text-xs text-brand-silver mt-2 leading-relaxed">
+                                Closed-cell & open-cell spray foam for sub-roof decks, crawlspaces, attics, and commercial cold storage environments.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Reduces monthly HVAC costs up to 40%</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Air & vapor barrier in a single application</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Drastically cuts exterior acoustic noise</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openServiceModal('envelope')" class="w-full py-2.5 rounded-lg border border-brand-border hover:border-brand-red text-slate-200 hover:text-white text-xs font-bold transition flex items-center justify-center gap-2">
+                            <span>Technical Specifications</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 5: Tile & Historical Slate Restoration -->
+                <div class="glass-card glass-card-hover rounded-2xl overflow-hidden border border-brand-border group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Tile and Slate Roofing" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute top-3 right-3 bg-brand-card text-brand-silver text-[11px] font-bold px-2.5 py-1 rounded border border-brand-border">
+                                HISTORIC / ESTATE
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-red transition">Clay Tile & Slate Restoration</h3>
+                            <p class="text-xs text-brand-silver mt-2 leading-relaxed">
+                                Expert restoration of historic Spanish tile, French flat tile, and natural Vermont slate. Lift-and-relay underlayment replacement.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> High-temp SBS self-adhering underlayments</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Custom lead-coated copper valley fabrication</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Preserves estate architectural authenticity</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openServiceModal('tile')" class="w-full py-2.5 rounded-lg border border-brand-border hover:border-brand-red text-slate-200 hover:text-white text-xs font-bold transition flex items-center justify-center gap-2">
+                            <span>Technical Specifications</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 6: 24/7 Infrared Leak Detection & Maintenance -->
+                <div class="glass-card glass-card-hover rounded-2xl overflow-hidden border border-brand-border group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Infrared Thermal Leak Detection" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute top-3 right-3 bg-brand-red text-white text-[11px] font-bold px-2.5 py-1 rounded">
+                                RAPID DISPATCH
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-red transition">Infrared Diagnostics & Care</h3>
+                            <p class="text-xs text-brand-silver mt-2 leading-relaxed">
+                                High-resolution drone FLIR thermal imaging to pinpoint subterranean water intrusion without destructive probing or downtime.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Sub-surface wet insulation mapping</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> Preventative annual commercial care contracts</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> 2-hour emergency storm repair response</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0">
+                        <button onclick="openServiceModal('diagnostics')" class="w-full py-2.5 rounded-lg border border-brand-border hover:border-brand-red text-slate-200 hover:text-white text-xs font-bold transition flex items-center justify-center gap-2">
+                            <span>Technical Specifications</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT PORTFOLIO (FILTERABLE SHOWCASE) -->
+    <section id="portfolio" class="py-20 bg-brand-panel border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/30 text-brand-red text-xs font-bold uppercase tracking-wider mb-2">
+                        <i class="fa-solid fa-briefcase"></i>
+                        Signature Architecture
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Recent Landmark Deployments</h2>
+                </div>
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap gap-2 mt-4 md:mt-0" id="portfolioFilter">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-lg bg-brand-red text-white text-xs font-bold transition">All Projects</button>
+                    <button data-filter="commercial" class="filter-btn px-4 py-2 rounded-lg bg-brand-card hover:bg-brand-border text-slate-300 text-xs font-bold transition">Commercial</button>
+                    <button data-filter="foam" class="filter-btn px-4 py-2 rounded-lg bg-brand-card hover:bg-brand-border text-slate-300 text-xs font-bold transition">Spray Foam</button>
+                    <button data-filter="residential" class="filter-btn px-4 py-2 rounded-lg bg-brand-card hover:bg-brand-border text-slate-300 text-xs font-bold transition">Luxury Residential</button>
+                </div>
+            </div>
+
+            <!-- Portfolio Cards -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolioGrid">
+                
+                <!-- Project 1 -->
+                <div class="portfolio-item commercial foam glass-card rounded-2xl overflow-hidden border border-brand-border">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d0fbb1861593?auto=format&fit=crop&w=800&q=80" alt="Tech Campus Spray Foam Roof" class="w-full h-56 object-cover">
+                    <div class="p-5">
+                        <div class="text-[11px] font-bold text-brand-red uppercase tracking-wider">Silicon Valley Tech Center</div>
+                        <h4 class="text-lg font-bold text-white mt-1">45,000 SF Seamless Cool Foam Retrofit</h4>
+                        <p class="text-xs text-brand-silver mt-2">Saved $120,000 by eliminating existing roof tear-off and cut seasonal cooling load by 34%.</p>
+                        <div class="mt-4 pt-3 border-t border-brand-border/60 flex items-center justify-between text-xs text-slate-400">
+                            <span><i class="fa-solid fa-shield-halved text-brand-red mr-1"></i> 25-Yr Carlisle Warranty</span>
+                            <span class="font-bold text-white">Carlisle SPF + Silicone</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-item residential glass-card rounded-2xl overflow-hidden border border-brand-border">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Modern Coastal Estate" class="w-full h-56 object-cover">
+                    <div class="p-5">
+                        <div class="text-[11px] font-bold text-brand-red uppercase tracking-wider">Pebble Beach Oceanfront Estate</div>
+                        <h4 class="text-lg font-bold text-white mt-1">Custom Standing Seam Zinc & Copper</h4>
+                        <p class="text-xs text-brand-silver mt-2">Marine-grade corrosion resistant standing seam designed to endure salt fog and 120mph offshore gusts.</p>
+                        <div class="mt-4 pt-3 border-t border-brand-border/60 flex items-center justify-between text-xs text-slate-400">
+                            <span><i class="fa-solid fa-shield-halved text-brand-red mr-1"></i> Lifetime Guarantee</span>
+                            <span class="font-bold text-white">24 Gauge Standing Seam</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-item commercial glass-card rounded-2xl overflow-hidden border border-brand-border">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Logistics Distribution Facility" class="w-full h-56 object-cover">
+                    <div class="p-5">
+                        <div class="text-[11px] font-bold text-brand-red uppercase tracking-wider">Pacific Logistics Distribution Hub</div>
+                        <h4 class="text-lg font-bold text-white mt-1">110,000 SF Mechanically Fastened TPO</h4>
+                        <p class="text-xs text-brand-silver mt-2">High solar-reflective TPO membrane with polyiso insulation boards for cold storage temperature preservation.</p>
+                        <div class="mt-4 pt-3 border-t border-brand-border/60 flex items-center justify-between text-xs text-slate-400">
+                            <span><i class="fa-solid fa-shield-halved text-brand-red mr-1"></i> 30-Yr NDL Warranty</span>
+                            <span class="font-bold text-white">GAF EverGuard 80-mil</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-item foam glass-card rounded-2xl overflow-hidden border border-brand-border">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Winery Facility Spray Foam" class="w-full h-56 object-cover">
+                    <div class="p-5">
+                        <div class="text-[11px] font-bold text-brand-red uppercase tracking-wider">Napa Valley Reserve Winery</div>
+                        <h4 class="text-lg font-bold text-white mt-1">Sub-Roof & Barrel Room Closed-Cell Insulation</h4>
+                        <p class="text-xs text-brand-silver mt-2">Precision climate control barrier maintaining steady 55°F subterranean barrel fermentation environment.</p>
+                        <div class="mt-4 pt-3 border-t border-brand-border/60 flex items-center justify-between text-xs text-slate-400">
+                            <span><i class="fa-solid fa-shield-halved text-brand-red mr-1"></i> SPFA Gold Quality</span>
+                            <span class="font-bold text-white">Closed-Cell 2.0 lb SPF</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="portfolio-item residential glass-card rounded-2xl overflow-hidden border border-brand-border">
+                    <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=80" alt="Historic Spanish Colonial Revival" class="w-full h-56 object-cover">
+                    <div class="p-5">
+                        <div class="text-[11px] font-bold text-brand-red uppercase tracking-wider">Historic Montecito Mission Revival</div>
+                        <h4 class="text-lg font-bold text-white mt-1">Handmade Clay Tile Restoration & Lift</h4>
+                        <p class="text-xs text-brand-silver mt-2">Preserved 100-year-old original barrel tiles while updating underlayments with dual-layer SBS modified bitumen.</p>
+                        <div class="mt-4 pt-3 border-t border-brand-border/60 flex items-center justify-between text-xs text-slate-400">
+                            <span><i class="fa-solid fa-shield-halved text-brand-red mr-1"></i> Historic Commission Cert</span>
+                            <span class="font-bold text-white">Mission Barrel Tile</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="portfolio-item commercial foam glass-card rounded-2xl overflow-hidden border border-brand-border">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Medical Center Roof Recovery" class="w-full h-56 object-cover">
+                    <div class="p-5">
+                        <div class="text-[11px] font-bold text-brand-red uppercase tracking-wider">St. Jude Regional Health Center</div>
+                        <h4 class="text-lg font-bold text-white mt-1">Zero-Downtime Hospital Foam Re-Roof</h4>
+                        <p class="text-xs text-brand-silver mt-2">Quiet application without fumes or patient disruption, sealing over 80 penetrations and HVAC curb drops.</p>
+                        <div class="mt-4 pt-3 border-t border-brand-border/60 flex items-center justify-between text-xs text-slate-400">
+                            <span><i class="fa-solid fa-shield-halved text-brand-red mr-1"></i> FM Global Class 1</span>
+                            <span class="font-bold text-white">SPF + High Solids Silicone</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- THE VANGUARD STANDARD VS ORDINARY CONTRACTORS MATRIX -->
+    <section id="matrix" class="py-20 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/30 text-brand-red text-xs font-bold uppercase tracking-wider mb-2">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    Quality Comparison
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">The Vanguard Engineered Standard</h2>
+                <p class="text-slate-400 mt-2 text-sm sm:text-base">Why Fortune 500 commercial property directors and high-end architects specify Vanguard over generic local contractors.</p>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse min-w-[650px] glass-card rounded-2xl overflow-hidden">
+                    <thead>
+                        <tr class="border-b border-brand-border bg-brand-panel/90 text-sm">
+                            <th class="p-5 font-bold text-slate-300">Engineering Dimension</th>
+                            <th class="p-5 font-bold text-white bg-brand-red/20 border-x border-brand-red/30 w-1/3">
+                                <span class="flex items-center gap-2 text-white">
+                                    <i class="fa-solid fa-crown text-amber-400"></i> Vanguard Roofing Standard
+                                </span>
+                            </th>
+                            <th class="p-5 font-bold text-slate-400 w-1/3">Typical Roofing Contractor</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-brand-border text-xs sm:text-sm">
+                        <tr>
+                            <td class="p-5 font-semibold text-slate-200">Diagnostic Inspection</td>
+                            <td class="p-5 bg-brand-red/10 border-x border-brand-red/30 text-white font-medium">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mr-2"></i> FLIR High-Res Drone Thermal Moisture Scan
+                            </td>
+                            <td class="p-5 text-slate-400">Visual walking inspection only</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-semibold text-slate-200">Warranty Protection</td>
+                            <td class="p-5 bg-brand-red/10 border-x border-brand-red/30 text-white font-medium">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mr-2"></i> 25 to 30-Year Non-Prorated (Labor & Materials)
+                            </td>
+                            <td class="p-5 text-slate-400">5 to 10-year prorated with fine print exclusions</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-semibold text-slate-200">Installation Crew</td>
+                            <td class="p-5 bg-brand-red/10 border-x border-brand-red/30 text-white font-medium">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mr-2"></i> In-House SPFA & GAF Master Certified Techs
+                            </td>
+                            <td class="p-5 text-slate-400">Third-party temp sub-contractors</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-semibold text-slate-200">Title 24 & Cool Roof Ratings</td>
+                            <td class="p-5 bg-brand-red/10 border-x border-brand-red/30 text-white font-medium">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mr-2"></i> CRRC Certified (Solar Reflectance Index &gt; 105)
+                            </td>
+                            <td class="p-5 text-slate-400">Basic off-the-shelf standard shingles/caps</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-semibold text-slate-200">Safety & Liability Insurance</td>
+                            <td class="p-5 bg-brand-red/10 border-x border-brand-red/30 text-white font-medium">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mr-2"></i> $10M Umbrella Liability & Full Worker's Comp
+                            </td>
+                            <td class="p-5 text-slate-400">State minimum $1M coverage</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS / CLIENT TRUST -->
+    <section class="py-20 bg-brand-panel border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/30 text-brand-red text-xs font-bold uppercase tracking-wider mb-2">
+                    <i class="fa-solid fa-comment-dots"></i>
+                    Client Endorsements
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Trusted by Commercial Facility Directors</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <!-- Review 1 -->
+                <div class="glass-card p-6 rounded-2xl border border-brand-border flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 mb-4">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-300 italic leading-relaxed">
+                            "Vanguard retrofitted our 60,000 sq ft warehouse with spray polyurethane foam without halting our shipping dock operations. Our cooling bills during July dropped over $4,200. The drone scans gave our board complete confidence."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-brand-border flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-red/20 text-brand-red flex items-center justify-center font-bold text-sm">
+                            MH
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-white">Marcus Henderson</div>
+                            <div class="text-xs text-brand-silver">Director of Facilities, BayLogix Inc.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="glass-card p-6 rounded-2xl border border-brand-border flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 mb-4">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-300 italic leading-relaxed">
+                            "For our coastal luxury residential projects, Vanguard is the only team we specify. Their custom standing seam metal fabrication and flashing detail are museum-grade. In 14 years of working together, zero leaks."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-brand-border flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-red/20 text-brand-red flex items-center justify-center font-bold text-sm">
+                            EC
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-white">Elena Chen, AIA</div>
+                            <div class="text-xs text-brand-silver">Principal Architect, Chen & Partners</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="glass-card p-6 rounded-2xl border border-brand-border flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 mb-4">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-300 italic leading-relaxed">
+                            "When atmospheric rivers hit last winter, other buildings in our office park were flooded. Our Vanguard TPO roof didn't give up a single drop. Their 24/7 service desk treats commercial clients like true partners."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-brand-border flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-red/20 text-brand-red flex items-center justify-center font-bold text-sm">
+                            RT
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-white">Robert Townsend</div>
+                            <div class="text-xs text-brand-silver">Managing Partner, Meridian Asset Management</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONSULTATION & DRONE INSPECTION LEAD FORM -->
+    <section id="contact" class="py-20 bg-brand-dark relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Info Left -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/30 text-brand-red text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-satellite-dish"></i>
+                        Complimentary Drone Assessment
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+                        Book Your Comprehensive Thermal Roof Diagnostic
+                    </h2>
+
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Don't wait for interior ceiling leaks to reveal hidden structural rot. Our FAA-certified pilots and master roof engineers will scan your roof envelope and deliver a detailed thermal analysis and transparent project bid within 48 hours.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-brand-panel border border-brand-border flex items-center justify-center text-brand-red shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-white">Regional Headquarters</div>
+                                <div class="text-xs text-brand-silver">450 Industrial Parkway, Suite 100, San Francisco Bay Area, CA</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-brand-panel border border-brand-border flex items-center justify-center text-brand-red shrink-0">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-white">Commercial Line</div>
+                                <div class="text-xs text-brand-silver">(800) 555-7663 / direct dispatch</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-brand-panel border border-brand-border flex items-center justify-center text-brand-red shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-white">Estimates & RFP Desk</div>
+                                <div class="text-xs text-brand-silver">bids@vanguardroofing.com</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp Quick Direct Link -->
+                    <div class="pt-4">
+                        <a href="https://wa.me/18005557663?text=Hi%20Vanguard%20Roofing,%20I%20would%20like%20to%20request%20a%20commercial%20roof%20inspection." target="_blank" class="inline-flex items-center gap-2.5 px-4 py-3 rounded-xl bg-emerald-700/80 hover:bg-emerald-600 text-white font-bold text-xs uppercase tracking-wider transition">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            Quick WhatsApp Connect with Chief Estimator
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form Right -->
+                <div class="lg:col-span-7 glass-card p-6 sm:p-10 rounded-2xl border border-brand-border shadow-2xl relative">
+                    <form id="leadCaptureForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-semibold text-slate-300 block mb-1">Full Name *</label>
+                                <input type="text" required class="w-full bg-brand-panel border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red" placeholder="e.g. David Vance">
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold text-slate-300 block mb-1">Company / Property Name</label>
+                                <input type="text" class="w-full bg-brand-panel border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red" placeholder="e.g. Apex Logistics LLC">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-semibold text-slate-300 block mb-1">Email Address *</label>
+                                <input type="email" required class="w-full bg-brand-panel border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red" placeholder="dvance@company.com">
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold text-slate-300 block mb-1">Phone Number *</label>
+                                <input type="tel" required class="w-full bg-brand-panel border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red" placeholder="(415) 555-0192">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="text-xs font-semibold text-slate-300 block mb-1">Property Address / City *</label>
+                                <input type="text" required class="w-full bg-brand-panel border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red" placeholder="100 Commercial Way, Fremont, CA">
+                            </div>
+                            <div>
+                                <label class="text-xs font-semibold text-slate-300 block mb-1">Primary Scope / Service</label>
+                                <select id="formServiceSelect" class="w-full bg-brand-panel border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-brand-red">
+                                    <option value="Commercial Spray Polyurethane Foam">Commercial Spray Polyurethane Foam</option>
+                                    <option value="Single-Ply TPO or PVC Commercial Roof">Single-Ply TPO or PVC Commercial Roof</option>
+                                    <option value="Luxury Standing Seam Metal">Luxury Standing Seam Metal</option>
+                                    <option value="Tile or Slate Restoration">Tile or Slate Restoration</option>
+                                    <option value="Building Envelope Foam Insulation">Building Envelope Foam Insulation</option>
+                                    <option value="Emergency Leak Repair">Emergency Leak Repair</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Estimate carry over notice -->
+                        <div id="estimateAttachedNotice" class="hidden p-3 rounded-lg bg-brand-red/10 border border-brand-red/30 text-xs text-brand-red font-semibold flex items-center gap-2">
+                            <i class="fa-solid fa-paperclip"></i>
+                            <span id="estimateNoticeText">Interactive estimate data attached to consultation submission.</span>
+                        </div>
+
+                        <div>
+                            <label class="text-xs font-semibold text-slate-300 block mb-1">Project Details / Roof Challenges</label>
+                            <textarea rows="3" class="w-full bg-brand-panel border border-brand-border rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red" placeholder="Describe roof age, current leaks, approximate square footage, or specific project milestones..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-brand-red to-brand-redDark text-white font-bold text-sm tracking-wider uppercase shadow-xl shadow-brand-red/40 hover:brightness-110 transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane text-xs"></i>
+                            Submit For Free Drone Inspection & Bid
+                        </button>
+                    </form>
+
+                    <!-- Form Confirmation Overlay -->
+                    <div id="formSuccessMessage" class="hidden absolute inset-0 bg-brand-panel/95 backdrop-blur-md rounded-2xl flex flex-col items-center justify-center p-8 text-center">
+                        <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-3xl mb-4">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white brand-font">Inspection Request Received!</h3>
+                        <p class="text-sm text-brand-silver mt-2 max-w-md">Our chief project estimator has logged your specs. You will receive a direct confirmation call within 2 business hours to finalize flight clearance and on-site scheduling.</p>
+                        <button onclick="document.getElementById('formSuccessMessage').classList.add('hidden')" class="mt-6 px-6 py-2.5 rounded-xl bg-brand-red text-white text-xs font-bold uppercase tracking-wider">
+                            Done
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-panel border-t border-brand-border pt-16 pb-12 text-slate-400 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-brand-border">
+                
+                <!-- Col 1: Brand -->
+                <div class="lg:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-brand-red flex items-center justify-center text-white text-lg">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <span class="brand-font text-2xl font-black text-white">VANGUARD<span class="text-brand-red">.</span></span>
+                    </div>
+                    <p class="text-xs text-brand-silver max-w-sm leading-relaxed">
+                        Industry leaders in spray polyurethane foam insulation, fluid-applied cool roof coatings, single-ply commercial assemblies, and architectural standing seam metal craft.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <span class="text-xs text-slate-400">California State License Board: <strong>#948210</strong></span>
+                    </div>
+                </div>
+
+                <!-- Col 2: Services -->
+                <div>
+                    <h5 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Systems</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="hover:text-white transition">Spray Foam (SPF)</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Single-Ply TPO & PVC</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Standing Seam Metal</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Silicone Roof Coatings</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Building Envelope Foam</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Quick Links -->
+                <div>
+                    <h5 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Company</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#matrix" class="hover:text-white transition">The Vanguard Standard</a></li>
+                        <li><a href="#portfolio" class="hover:text-white transition">Landmark Projects</a></li>
+                        <li><a href="#before-after" class="hover:text-white transition">Restoration Slider</a></li>
+                        <li><a href="#estimator" class="hover:text-white transition">Interactive Estimator</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Safety Compliance</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Service Areas -->
+                <div>
+                    <h5 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Service Territory</h5>
+                    <p class="text-brand-silver leading-relaxed mb-3">
+                        Deploying fully-equipped mobile spray rigs across Northern California, San Francisco Bay Area, Silicon Valley, Sacramento, and Central Valley.
+                    </p>
+                    <div class="text-white font-bold text-sm">24/7 Hotline: (800) 555-7663</div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright & Disclaimer -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
+                <div>
+                    &copy; 2026 Vanguard Roofing & Foam Systems Inc. All rights reserved. 
+                </div>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-slate-300">Privacy Policy</a>
+                    <a href="#" class="hover:text-slate-300">Terms of Service</a>
+                    <a href="#" class="hover:text-slate-300">Title 24 Compliance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SERVICE DETAIL SPECIFICATIONS MODAL -->
+    <div id="serviceModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-brand-panel border border-brand-border rounded-2xl max-w-2xl w-full p-6 sm:p-8 relative shadow-2xl overflow-y-auto max-h-[90vh]">
+            <button onclick="closeServiceModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div id="modalContent">
+                <!-- Dynamically Populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Service modal database
+        const serviceSpecs = {
+            spf: {
+                title: "Spray Polyurethane Foam (SPF) Engineering",
+                subtitle: "Seamless Monolithic Cool Roof Assembly",
+                description: "Spray Polyurethane Foam is applied as a liquid that expands 30 times its volume within seconds, creating a rigid, continuous closed-cell waterproof layer over any substrate. Topped with two coats of high-solids silicone and ceramic granule embedment.",
+                bullets: [
+                    "R-Value: R-6.5 per inch (Industry Highest)",
+                    "Tensile Strength: 40-50 psi according to ASTM D1623",
+                    "Permeance: Less than 0.8 Perms (Class II Vapor Retarder)",
+                    "Solar Reflectance: 88% Initial / 82% 3-Year Aged",
+                    "Warranty: 25-30 Year Non-Prorated Carlisle & Wedge Standards"
+                ]
+            },
+            tpo: {
+                title: "Single-Ply TPO & PVC Commercial Membranes",
+                subtitle: "Industrial Heat-Welded Thermoplastic Systems",
+                description: "Single-ply TPO offers high resistance to ultraviolet, ozone, and chemical exposure. Vanguard utilizes robotic hot-air welders to bond seams at 1,000°F, creating a unified seam stronger than the membrane itself.",
+                bullets: [
+                    "Thicknesses: 60-mil, 72-mil, and 80-mil reinforced",
+                    "Puncture Resistance: 400 lbf puncture strength (ASTM F904)",
+                    "Energy Star & Title 24 Compliant white reflective surface",
+                    "Ideal for restaurants with grease hood exhausts (PVC option)"
+                ]
+            },
+            metal: {
+                title: "Architectural Standing Seam Metal",
+                subtitle: "Concealed Fastener Luxury Roofing",
+                description: "Fabricated from heavy-gauge 24 GA Galvalume steel, copper, or architectural zinc. Each seam rises 1.5 to 2.0 inches above the drainage plane, fastened with floating clips to allow natural thermal expansion and contraction without fastener fatigue.",
+                bullets: [
+                    "Wind Uplift: Tested to UL 580 Class 90 (140+ MPH winds)",
+                    "Finish: Fluropon Kynar 500 / 70% PVDF Resin",
+                    "Class A Fire Rated non-combustible building product",
+                    "Expected Lifespan: 50 to 75+ years"
+                ]
+            },
+            envelope: {
+                title: "Whole-Building Envelope Spray Foam",
+                subtitle: "Closed-Cell & Open-Cell Thermal Air Barriers",
+                description: "Stops uncontrolled air infiltration, which accounts for up to 40% of building heating and cooling loss. Adds significant structural rack strength to wall and sub-roof assemblies.",
+                bullets: [
+                    "Air Impermeable: Exceeds ASTM E283 air barrier standards",
+                    "Zero Ozone Depletion Blowing Agents (HFO Technology)",
+                    "Sound Transmission Class (STC) acoustic reduction",
+                    "Prevents moisture condensation inside attic and cavity walls"
+                ]
+            },
+            tile: {
+                title: "Clay Tile & Natural Slate Restoration",
+                subtitle: "Historic Estate Preservation Engineering",
+                description: "Specialized delicate recovery process where authentic historic roof tiles are cataloged and lifted, allowing rotted roof decks to be re-sheeted and sealed with modern high-temperature self-adhering membranes before relaying the tile.",
+                bullets: [
+                    "Copper & Lead-Coated Valley Flashing Fabrication",
+                    "Dual-Layer SBS modified bitumen underlayment rating",
+                    "Stainless steel ring-shank fasteners for lifetime tie-down",
+                    "Color-matched mortar bedding and eave closure birds-stops"
+                ]
+            },
+            diagnostics: {
+                title: "Drone FLIR Thermal Infrared Diagnostics",
+                subtitle: "Non-Destructive Sub-Surface Moisture Mapping",
+                description: "Using calibrated radiometric thermal sensors mounted on high-end enterprise drones, we detect the difference in thermal mass between dry insulation and water-soaked insulation after sunset.",
+                bullets: [
+                    "Pinpoints exact leak origins with sub-inch accuracy",
+                    "Eliminates unnecessary whole-roof replacements",
+                    "Generates detailed CAD moisture contour reports for insurance",
+                    "FAA Part 107 Commercial Remote Pilot certified missions"
+                ]
+            }
+        };
+
+        function openServiceModal(key) {
+            const data = serviceSpecs[key];
+            if (!data) return;
+            const content = `
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/30 text-brand-red text-xs font-bold uppercase mb-3">
+                    ${data.subtitle}
+                </div>
+                <h3 class="text-2xl font-bold text-white brand-font">${data.title}</h3>
+                <p class="text-sm text-slate-300 mt-3 leading-relaxed">${data.description}</p>
+                <div class="mt-6 p-4 rounded-xl bg-brand-dark/80 border border-brand-border">
+                    <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">Engineering Specifications</h4>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        ${data.bullets.map(b => `<li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-red"></i> ${b}</li>`).join('')}
+                    </ul>
+                </div>
+                <div class="mt-6 flex justify-end gap-3">
+                    <button onclick="closeServiceModal()" class="px-5 py-2.5 rounded-lg border border-brand-border text-white text-xs font-bold">Close</button>
+                    <a href="#contact" onclick="closeServiceModal()" class="px-5 py-2.5 rounded-lg bg-brand-red text-white text-xs font-bold">Request Specs On-Site</a>
+                </div>
+            `;
+            document.getElementById('modalContent').innerHTML = content;
+            document.getElementById('serviceModal').classList.remove('hidden');
+        }
+
+        function closeServiceModal() {
+            document.getElementById('serviceModal').classList.add('hidden');
+        }
+
+        // Close modal on escape
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeServiceModal();
+        });
+
+        // ------------------ INTERACTIVE COST ESTIMATOR ENGINE ------------------
+        const areaSlider = document.getElementById('areaSlider');
+        const areaValueDisplay = document.getElementById('areaValueDisplay');
+        const pitchSelect = document.getElementById('pitchSelect');
+        const storiesSelect = document.getElementById('storiesSelect');
+        const tearOffCheckbox = document.getElementById('tearOffCheckbox');
+        const systemButtons = document.querySelectorAll('.system-btn');
+
+        let currentRate = 8.50; // default SPF rate
+        let currentSystemName = "Commercial Spray Foam (SPF) + Cool Roof";
+
+        function updateCostEstimator() {
+            const area = parseInt(areaSlider.value, 10);
+            areaValueDisplay.textContent = `${area.toLocaleString()} sq ft`;
+
+            const pitchMult = parseFloat(pitchSelect.value);
+            const storyMult = parseFloat(storiesSelect.value);
+            const tearOffCost = tearOffCheckbox.checked ? (area * 1.80) : 0;
+
+            const baseCost = (area * currentRate * pitchMult * storyMult) + tearOffCost;
+            const minEstimate = Math.round(baseCost * 0.95);
+            const maxEstimate = Math.round(baseCost * 1.15);
+
+            document.getElementById('estimatedPriceRange').textContent = 
+                `$${minEstimate.toLocaleString()} - $${maxEstimate.toLocaleString()}`;
+
+            // Detailed itemized breakdown
+            const materials = Math.round(baseCost * 0.48);
+            const labor = Math.round(baseCost * 0.42);
+            const permits = Math.round(baseCost * 0.10);
+            const annualSavings = Math.round(area * 0.38);
+
+            document.getElementById('breakdownMaterials').textContent = `$${materials.toLocaleString()}`;
+            document.getElementById('breakdownLabor').textContent = `$${labor.toLocaleString()}`;
+            document.getElementById('breakdownPermits').textContent = `$${permits.toLocaleString()}`;
+            document.getElementById('breakdownSavings').textContent = `-$${annualSavings.toLocaleString()} / year`;
+            document.getElementById('selectedSystemLabel').textContent = `Includes ${currentSystemName} + 25-Yr System`;
+        }
+
+        // System selection listener
+        systemButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                systemButtons.forEach(b => {
+                    b.classList.remove('active', 'border-brand-red', 'bg-brand-red/10', 'text-white');
+                    b.classList.add('border-brand-border', 'bg-brand-panel', 'text-slate-300');
+                });
+                btn.classList.add('active', 'border-brand-red', 'bg-brand-red/10', 'text-white');
+                btn.classList.remove('border-brand-border', 'bg-brand-panel', 'text-slate-300');
+
+                currentRate = parseFloat(btn.dataset.rate);
+                currentSystemName = btn.dataset.name;
+                updateCostEstimator();
+            });
+        });
+
+        areaSlider.addEventListener('input', updateCostEstimator);
+        pitchSelect.addEventListener('change', updateCostEstimator);
+        storiesSelect.addEventListener('change', updateCostEstimator);
+        tearOffCheckbox.addEventListener('change', updateCostEstimator);
+
+        // Transfer estimate values to contact form
+        function transferEstimateToContact() {
+            const area = areaSlider.value;
+            const estRange = document.getElementById('estimatedPriceRange').textContent;
+            const notice = document.getElementById('estimateAttachedNotice');
+            const noticeText = document.getElementById('estimateNoticeText');
+
+            noticeText.textContent = `Attached Estimate: ${area} sq ft for ${currentSystemName} (${estRange})`;
+            notice.classList.remove('hidden');
+
+            const serviceSelect = document.getElementById('formServiceSelect');
+            if (currentSystemName.includes('Spray Foam')) serviceSelect.value = "Commercial Spray Polyurethane Foam";
+            else if (currentSystemName.includes('TPO')) serviceSelect.value = "Single-Ply TPO or PVC Commercial Roof";
+            else if (currentSystemName.includes('Metal')) serviceSelect.value = "Luxury Standing Seam Metal";
+
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ------------------ BEFORE/AFTER SLIDER INTERACTION ------------------
+        const wrapper = document.getElementById('comparisonWrapper');
+        const beforeClip = document.getElementById('beforeClip');
+        const sliderHandle = document.getElementById('sliderHandle');
+        let isSliding = false;
+
+        function setSliderPosition(x) {
+            const rect = wrapper.getBoundingClientRect();
+            let pos = ((x - rect.left) / rect.width) * 100;
+            if (pos < 0) pos = 0;
+            if (pos > 100) pos = 100;
+
+            beforeClip.style.width = `${pos}%`;
+            sliderHandle.style.left = `${pos}%`;
+        }
+
+        wrapper.addEventListener('mousedown', (e) => {
+            isSliding = true;
+            setSliderPosition(e.clientX);
+        });
+
+        window.addEventListener('mouseup', () => { isSliding = false; });
+        window.addEventListener('mousemove', (e) => {
+            if (!isSliding) return;
+            setSliderPosition(e.clientX);
+        });
+
+        // Touch support for mobile devices
+        wrapper.addEventListener('touchstart', (e) => {
+            isSliding = true;
+            setSliderPosition(e.touches[0].clientX);
+        });
+        window.addEventListener('touchend', () => { isSliding = false; });
+        window.addEventListener('touchmove', (e) => {
+            if (!isSliding) return;
+            setSliderPosition(e.touches[0].clientX);
+        });
+
+        // ------------------ PORTFOLIO FILTERING ------------------
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-brand-red', 'text-white');
+                    b.classList.add('bg-brand-card', 'text-slate-300');
+                });
+                btn.classList.add('bg-brand-red', 'text-white');
+                btn.classList.remove('bg-brand-card', 'text-slate-300');
+
+                const filter = btn.dataset.filter;
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // ------------------ FORM SUBMISSION ------------------
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            document.getElementById('formSuccessMessage').classList.remove('hidden');
+            e.target.reset();
+        }
+
+        // ------------------ MOBILE NAVIGATION TOGGLE ------------------
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Initial setup run
+        window.onload = function() {
+            updateCostEstimator();
+        };
+    </script>
+</body>
+</html>
